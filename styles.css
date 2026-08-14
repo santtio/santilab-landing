@@ -89,10 +89,10 @@ body.is-loading{overflow:hidden;}
 .mais-word:nth-child(2){animation-delay:1.2s;}
 .mais-word:nth-child(3){animation-delay:2.3s;}
 .intro-phrase:nth-child(2){animation-delay:3.4s;}
-.intro-phrase:nth-child(3){animation:intro-final-inout 1.8s cubic-bezier(0.65,0,0.35,1) 4.5s forwards;}
+.intro-phrase:nth-child(3){animation:intro-final-inout 1.8s cubic-bezier(0.65,0,0.35,1) 4.5s forwards; color:var(--violet);}
 .intro-phrase em{
-  font-style:normal; color:var(--violet);
-  text-shadow:0 0 34px rgba(124,147,184,0.65);
+  font-style:normal; color:var(--ink);
+  text-shadow:0 0 34px rgba(255,255,255,0.5);
 }
 @keyframes intro-cycle{
   0%{opacity:0; transform:translate(-50%,-10%) scale(0.9);}
@@ -257,7 +257,8 @@ h1 .circled .circle-mark path:last-child{opacity:0.45;}
 /* SHOWCASE */
 .showcase-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
 .mock-page{
-  background:#000; border:1px solid var(--border); border-radius:12px; padding:20px;
+  display:block; background:#000; border:1px solid var(--border); border-radius:12px; padding:20px;
+  text-decoration:none; color:inherit;
   transition:border-color .25s, transform .25s, box-shadow .25s;
 }
 .mock-page:hover{
@@ -273,6 +274,19 @@ h1 .circled .circle-mark path:last-child{opacity:0.45;}
 .mock-page .m-blocks{display:flex; gap:7px;}
 .mock-page .m-blocks div{flex:1; height:34px; background:#141418; border:1px solid var(--border); border-radius:6px;}
 .mock-page .m-tag{margin-top:16px; font-family:'JetBrains Mono', monospace; font-size:10.5px; color:var(--muted);}
+.mock-page .m-browserbar{display:flex; align-items:center; gap:5px; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid var(--border);}
+.mock-page .m-browserbar span{width:7px; height:7px; border-radius:50%; background:var(--border);}
+.mock-page .m-browserbar span:nth-child(1){background:#ff5f57;}
+.mock-page .m-browserbar span:nth-child(2){background:#febc2e;}
+.mock-page .m-browserbar span:nth-child(3){background:#28c840;}
+.mock-page .m-url{margin-left:7px; font-family:'JetBrains Mono', monospace; font-size:10px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+.mock-page-real .m-photo{
+  height:110px; border-radius:8px; margin-bottom:20px; border:1px solid var(--border);
+  background-color:var(--violet-soft); background-size:cover; background-position:top center;
+  transition:transform .25s;
+}
+.mock-page-real:hover .m-photo{transform:scale(1.03);}
+.mock-page-real .m-title{margin-bottom:0;}
 
 /* PRICING */
 .pricing-card{
