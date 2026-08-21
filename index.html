@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Landing pages rápidas e sob medida pra pequenos negócios venderem online — sem agência, sem enrolação, sem mensalidade.">
 <title>santi.lab — landing pages sob medida</title>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="santi.lab">
+<meta property="og:title" content="santi.lab — landing pages sob medida">
+<meta property="og:description" content="landing pages rápidas e sob medida pra pequenos negócios venderem online — sem agência, sem enrolação, sem mensalidade.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="santi.lab — landing pages sob medida">
+<meta name="twitter:description" content="landing pages rápidas e sob medida pra pequenos negócios venderem online — sem agência, sem enrolação, sem mensalidade.">
+
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -31,14 +40,19 @@
 <main>
 <div class="wrap">
   <nav>
-    <div class="logo">santi<span class="dot">.</span>lab</div>
-    <div class="nav-links">
+    <a class="logo" href="#">santi<span class="dot">.</span>lab</a>
+    <div class="nav-links" id="navLinks">
       <a href="#recebe">o que você recebe</a>
       <a href="#exemplos">exemplos</a>
       <a href="#precos">preço</a>
       <a href="#faq">faq</a>
     </div>
-    <a class="btn-outline" href="#contato">falar comigo</a>
+    <div class="nav-actions">
+      <a class="btn-outline" href="https://wa.me/5531992609663" target="_blank" rel="noopener">falar comigo</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </nav>
 </div>
 
@@ -48,7 +62,7 @@
     <h1>sua landing page <span class="accent">no ar</span><br><span class="fade circled">em até 3 dias.<svg class="circle-mark" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true"><path d="M14,54 C6,26 56,3 112,2 C176,1 212,18 208,48 C205,72 160,88 104,87 C50,86 10,72 9,48 C8,42 13,45 18,47"/><path d="M20,48 C14,22 64,6 116,5 C172,4 206,22 202,45 C199,66 162,84 106,83 C54,82 16,68 14,44 C13,40 17,43 21,45"/></svg></span></h1>
     <p class="lead" id="leadPrompt"><span class="lead-prompt-sym">$</span> <span class="lead-typed" id="leadTyped"></span><span class="lead-cursor" id="leadCursor"></span><noscript>eu projeto e publico páginas rápidas e sob medida pra pequenos negócios venderem online — sem agência, sem enrolação, sem mensalidade.</noscript></p>
     <div class="hero-actions">
-      <a class="btn-primary" href="#contato">pedir minha página</a>
+      <a class="btn-primary" href="https://wa.me/5531992609663" target="_blank" rel="noopener">pedir minha página</a>
       <a class="btn-ghost" href="#exemplos">ver exemplos</a>
     </div>
   </div>
@@ -185,7 +199,7 @@
       <p>alguns tipos de página que já saíram do papel.</p>
     </div>
     <div class="showcase-grid reveal-group">
-      <a class="mock-page mock-page-real" href="https://santtio.github.io/ana-souza-lp/" target="_blank" rel="noopener">
+      <a class="mock-page mock-page-real" href="https://fisioanasouza.vercel.app/" target="_blank" rel="noopener">
         <div class="m-browserbar"><span></span><span></span><span></span><div class="m-url">santtio.github.io/ana-souza-lp</div></div>
         <div class="m-photo" style="background-image:url('assets/ana-souza-preview.jpg')"></div>
         <div class="m-nav"><div class="m-logo">ana souza</div><div class="m-btn">ver site</div></div>
@@ -226,7 +240,7 @@
         <li>entrega em até 3 dias úteis</li>
         <li>suporte por 7 dias após a entrega</li>
       </ul>
-      <a class="btn-primary" href="#contato">pedir minha página</a>
+      <a class="btn-primary" href="https://wa.me/5531992609663" target="_blank" rel="noopener">pedir minha página</a>
       <div class="fine">pagamento único · sem mensalidade · sem taxa escondida</div>
     </div>
   </div>
@@ -269,14 +283,14 @@
       <div class="eyebrow">// pronto pra começar</div>
       <h2>bora tirar sua página do papel?</h2>
       <p>me chama e em poucos dias sua página já está no ar.</p>
-      <a class="btn-primary" href="#contato">pedir minha página</a>
+      <a class="btn-primary" href="https://wa.me/5531992609663" target="_blank" rel="noopener">pedir minha página</a>
     </div>
   </div>
 </section>
 
 <footer id="contato" class="wrap">
   <div class="logo">santi<span class="dot">.</span>lab</div>
-  <p>feito por santi.lab · fale via WhatsApp ou e-mail</p>
+  <p>feito por santi.lab</p>
 </footer>
 </main>
 

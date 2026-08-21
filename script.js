@@ -317,3 +317,29 @@
     runCycle();
   }
 })();
+
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  if(!toggle || !links) return;
+
+  function closeMenu(){
+    toggle.classList.remove('is-open');
+    links.classList.remove('is-open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+
+  toggle.addEventListener('click', function(){
+    var isOpen = links.classList.toggle('is-open');
+    toggle.classList.toggle('is-open', isOpen);
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A') closeMenu();
+  });
+
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 800) closeMenu();
+  });
+})();
